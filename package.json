@@ -1,0 +1,25 @@
+{
+  "name": "apick-regional-lead-finder",
+  "version": "1.0.0",
+  "description": "지역별 사업체 리드 찾기 — 시·도·시군구와 키워드로 사업체를 검색해 영업 후보 목록 CSV 를 만듭니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "regional-lead-finder": "bin/regional-lead-finder.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/regional-lead-finder.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "lead",
+    "business"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
